@@ -11,7 +11,7 @@ const a = t.about;
   <div class="wrap about">
     <div class="about-photo">
       {photo ? (
-        <Image src={photo} alt={t.intro.name} widths={[400, 800]} sizes="320px" class="photo" />
+        <Image src={photo} alt={t.intro.name} widths={[300, 600]} quality={88} sizes="425px" class="photo" />
       ) : (
         <div class="pending photo-pending">{a.photoPending}</div>
       )}
@@ -45,14 +45,14 @@ const a = t.about;
 </section>
 
 <style>
-  /* The photo is as tall as the text up to the facts; certifications run below it */
+  /* Portrait photo at the top left of the text; certifications run below the text */
   .about {
     display: grid;
     grid-template-columns: 340px minmax(0, 1fr);
     grid-template-areas: "photo text" ". certs";
     column-gap: 72px;
   }
-  .about-photo { grid-area: photo; position: relative; min-height: 420px; }
+  .about-photo { grid-area: photo; position: relative; align-self: start; width: 100%; aspect-ratio: 4 / 5; }
   .about-text { grid-area: text; }
   .about-certs { grid-area: certs; margin-top: 40px; max-width: 68ch; }
   .about-certs h3 { font-size: var(--t-md); letter-spacing: -0.015em; }
@@ -87,7 +87,7 @@ const a = t.about;
   @media (max-width: 860px) {
     .about { grid-template-columns: 1fr; grid-template-areas: "photo" "text" "certs"; row-gap: 32px; }
     .about-certs { margin-top: 8px; }
-    .about-photo { min-height: 0; max-width: 220px; aspect-ratio: 4 / 5; }
+    .about-photo { max-width: 220px; }
     .facts { grid-template-columns: 1fr; }
   }
 </style>

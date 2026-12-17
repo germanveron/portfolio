@@ -32,7 +32,7 @@ export const es: Site = {
     lead: 'Tengo experiencia en fintech, e‑commerce y pagos: lideré API Checkout y BNPL en Personal Pay, después de más de 10 años en procesos, operaciones y Customer Experience, incluido Mercado Libre. Acá están cinco productos y flujos de IA que diseñé y construí yo mismo.',
     ctaCases: 'Ver IA aplicada',
     ctaCv: 'Descargar CV',
-    location: 'Actualmente resido en Alemania, y busco trabajo en remoto desde Europa, o presencial/híbrido en Munich.',
+    location: 'Actualmente resido en Alemania, y busco trabajo en remoto desde Europa, o presencial/híbrido en Alemania.',
   },
   ai: {
     title: 'IA Aplicada',
@@ -73,7 +73,7 @@ export const es: Site = {
         context: 'Fintech, Argentina',
         roles: [
           {
-            title: 'Product Manager | Product Owner API Checkout',
+            title: 'Product Owner API Checkout',
             period: 'Ene 2025 – Ago 2026',
             scale: '~3M usuarios',
             achievements: [
@@ -208,7 +208,7 @@ export const es: Site = {
       },
       {
         title: 'Qué busco',
-        text: 'Roles de Product Manager o Product Owner en fintech, pagos y sectores afines. En remoto desde Europa, o presencial/híbrido solo en Munich.',
+        text: 'Roles de Product Manager o Product Owner en fintech, pagos y sectores afines. En remoto desde Europa, o presencial/híbrido en Alemania.',
       },
     ],
     facts: [

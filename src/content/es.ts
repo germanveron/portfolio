@@ -200,7 +200,7 @@ export const es: Site = {
     title: 'Sobre mí',
     photoPending: 'Foto pendiente',
     intro:
-      'Soy Product Manager y Product Owner especializado en pagos y fintech. Combino más de 2 años liderando producto en Personal Pay (Argentina) con más de 10 años en procesos, operaciones y customer experience en LATAM, incluido Mercado Libre.',
+      'Trabajo en Product Management, con foco en pagos y fintech. Combino más de 2 años como Product Owner en Personal Pay (Argentina) con más de 10 años en procesos, operaciones y customer experience en LATAM, incluido Mercado Libre.',
     blocks: [
       {
         title: 'Cómo trabajo',

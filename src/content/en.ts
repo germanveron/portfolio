@@ -200,7 +200,7 @@ export const en: Site = {
     title: 'About',
     photoPending: 'Photo pending',
     intro:
-      'I’m a Product Manager and Product Owner specialized in payments and fintech. I combine 2+ years leading product at Personal Pay (Argentina) with 10+ years in processes, operations and customer experience in LATAM, including Mercado Libre.',
+      'I work in Product Management, with a focus on payments and fintech. I combine 2+ years as a Product Owner at Personal Pay (Argentina) with 10+ years in processes, operations and customer experience in LATAM, including Mercado Libre.',
     blocks: [
       {
         title: 'How I work',

@@ -32,7 +32,7 @@ export const es: Site = {
     lead: 'Tengo experiencia en fintech, e‑commerce y pagos: lideré API Checkout y BNPL en Personal Pay, después de más de 10 años en procesos, operaciones y Customer Experience, incluido Mercado Libre. Acá están cinco productos y flujos de IA que diseñé y construí yo mismo.',
     ctaCases: 'Ver IA aplicada',
     ctaCv: 'Descargar CV',
-    location: 'Actualmente resido en Alemania y busco trabajo presencial/híbrido en el país, o en remoto desde Europa.',
+    location: 'Actualmente resido en Múnich y busco trabajo presencial/híbrido en Alemania, o en remoto desde Europa.',
   },
   ai: {
     title: 'IA Aplicada',
@@ -212,7 +212,7 @@ export const es: Site = {
       },
     ],
     facts: [
-      { label: 'Base', value: 'Munich, Alemania' },
+      { label: 'Base', value: 'Múnich, Alemania' },
       { label: 'Ciudadanía', value: 'Española (UE)' },
       { label: 'Idiomas', value: 'Español nativo, inglés avanzado' },
       { label: 'Formación', value: 'Ingeniero Industrial, UADE (2018)' },

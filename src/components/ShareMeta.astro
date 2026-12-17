@@ -4,7 +4,8 @@
 interface Props { title: string; description: string; path: string; lang: 'es' | 'en' }
 const { title, description, path, lang } = Astro.props;
 const origin = 'https://germanveron.com';
-const image = `${origin}/og/og-${lang}.jpg`;
+// Apps cache previews by file name: rename the file to force a fresh one.
+const image = `${origin}/og/${lang === 'es' ? 'og-es' : 'german-veron-en'}.jpg`;
 const alt = lang === 'es'
   ? 'Germán Verón, Product Manager & Product Owner de pagos que construye con IA'
   : 'Germán Verón, Product Manager & Product Owner in payments who builds with AI';

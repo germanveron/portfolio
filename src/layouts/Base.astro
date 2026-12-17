@@ -4,6 +4,7 @@ import '@fontsource-variable/schibsted-grotesk';
 import '../styles/global.css';
 import type { Site } from '../content/types';
 import Nav from '../components/Nav.astro';
+import ShareMeta from '../components/ShareMeta.astro';
 
 interface Props {
   t: Site;
@@ -26,9 +27,7 @@ const { t, other, title, description, paths, home = false } = Astro.props;
     <link rel="alternate" hreflang="es" href={paths.es} />
     <link rel="alternate" hreflang="en" href={paths.en} />
     <link rel="alternate" hreflang="x-default" href={paths.en} />
-    <meta property="og:title" content={title} />
-    <meta property="og:description" content={description} />
-    <meta property="og:type" content="website" />
+    <ShareMeta title={title} description={description} path={paths[t.lang]} lang={t.lang} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <!-- Umami analytics (self-hosted, no cookies). Only counts visits on the live domain, not local previews. -->
     <script is:inline defer src="https://stats.germanveron.com/script.js" data-website-id="33b719ce-7ebf-4631-8667-9f398bbff8ca" data-domains="germanveron.com,www.germanveron.com"></script>

@@ -1,12 +1,17 @@
 ---
 // Root: send visitors to /es/ or /en/ based on the browser language (English by default).
+// Link previews read this page without following the redirect, so it needs its own share data.
+import ShareMeta from '../components/ShareMeta.astro';
+import { en } from '../content/en';
 ---
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Germán Verón | Product Management</title>
+    <title>{en.meta.title}</title>
+    <meta name="description" content={en.meta.description} />
+    <ShareMeta title={en.meta.title} description={en.meta.description} path="/" lang="en" />
     <script is:inline>
       (function () {
         var langs = navigator.languages || [navigator.language || ''];
